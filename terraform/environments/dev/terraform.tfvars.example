@@ -1,0 +1,7 @@
+region           = "ap-mumbai-1"
+tenancy_ocid     = "ocid1.tenancy.oc1..examplechangeme"
+compartment_ocid = "ocid1.compartment.oc1..examplechangeme"
+alarm_email      = "you@example.com"
+bucket_name      = "log-archive-bucket"
+namespace        = "example-namespace"
+retention_days   = 365
