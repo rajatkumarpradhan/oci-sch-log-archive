@@ -1,0 +1,12 @@
+{
+  "_comment": "SIMULATED sample config, hand-written to demo the auditor. Not an exported OCI object.",
+  "connector": {
+    "source_kind": "logging",
+    "target_kind": "objectStorage",
+    "batch_rollover_size_in_mbs": 100,
+    "batch_rollover_time_in_ms": 420000,
+    "object_name_prefix": "logs/"
+  },
+  "bucket": {"retention_days": 365, "access_type": "NoPublicAccess"},
+  "alarm": {"namespace": "oci_service_connector_hub", "severity": "CRITICAL"}
+}
